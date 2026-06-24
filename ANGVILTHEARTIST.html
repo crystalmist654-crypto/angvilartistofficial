@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>ANGVIL ARTIST | Creative Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--c1:#00e5ff;--c2:#8b5cf6;--c3:#ff4fd8;--bg:#050816;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Poppins,sans-serif;background:var(--bg);color:#fff;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;
+background:
+radial-gradient(circle at 20% 20%,rgba(0,229,255,.18),transparent 30%),
+radial-gradient(circle at 80% 20%,rgba(139,92,246,.18),transparent 30%),
+radial-gradient(circle at 50% 80%,rgba(255,79,216,.15),transparent 30%);
+animation:bg 12s infinite alternate}
+@keyframes bg{to{transform:scale(1.1);filter:hue-rotate(40deg)}}
+nav{position:fixed;left:20px;top:50%;transform:translateY(-50%);z-index:100}
+nav a{display:block;margin:10px 0;padding:10px 14px;text-decoration:none;color:white;background:rgba(255,255,255,.08);border-radius:20px}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:20px}
+.logo{font-family:Orbitron,sans-serif;font-size:6rem;font-weight:900;background:linear-gradient(90deg,var(--c1),white,var(--c3));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.type{height:40px;color:var(--c1)}
+.btn{display:inline-block;margin:8px;padding:12px 22px;border-radius:30px;background:linear-gradient(90deg,var(--c2),var(--c3));color:white;text-decoration:none}
+section{padding:80px 12%}
+h2{font-family:Orbitron,sans-serif;color:var(--c1);margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:rgba(255,255,255,.06);padding:22px;border-radius:20px;backdrop-filter:blur(10px);transition:.3s;cursor:pointer}
+.card:hover{transform:translateY(-8px) scale(1.02)}
+.hidden{display:none;margin-top:10px;color:#ddd}
+footer{text-align:center;padding:40px;color:#aaa}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#designs">Designs</a>
+<a href="#projects">Projects</a>
+</nav>
+
+<section class="hero">
+<div>
+<div class="logo">ANGVIL</div>
+<div class="type" id="type"></div>
+<p>Singer • Designer • Creator • Dreamer</p><br>
+<a class="btn" href="https://youtube.com/@angvil-idol">YouTube</a>
+<a class="btn" href="https://instagram.com/angvilidol">Instagram</a>
+</div>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="grid">
+<div class="card" onclick="toggle(this)">👤 Rupsha / ANGVIL<div class="hidden">Creative artist, designer and creator.</div></div>
+<div class="card" onclick="toggle(this)">🎂 Birthday<div class="hidden">March 25, 2013</div></div>
+<div class="card" onclick="toggle(this)">🌍 Languages<div class="hidden">English, Bengali, Hindi, Odia, French (learning), Korean (learning)</div></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card" onclick="toggle(this)">🎤 Singing<div class="hidden">Vocal practice and covers.</div></div>
+<div class="card" onclick="toggle(this)">🎨 Design<div class="hidden">Posters, concepts and branding.</div></div>
+<div class="card" onclick="toggle(this)">💻 Coding<div class="hidden">Websites and creative projects.</div></div>
+<div class="card" onclick="toggle(this)">📊 Presentations<div class="hidden">PowerPoint and visual storytelling.</div></div>
+</div>
+</section>
+
+<section id="designs">
+<h2>Design Studio</h2>
+<div class="grid">
+<div class="card" onclick="toggle(this)">🖼 Posters<div class="hidden">Artist posters and concepts.</div></div>
+<div class="card" onclick="toggle(this)">💜 Album Covers<div class="hidden">Future music branding ideas.</div></div>
+<div class="card" onclick="toggle(this)">✨ Logos<div class="hidden">ANGVIL logo experiments.</div></div>
+<div class="card" onclick="toggle(this)">📱 UI Design<div class="hidden">Website and app concepts.</div></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Upcoming Projects</h2>
+<div class="grid">
+<div class="card" onclick="toggle(this)">🎵 Pop Queen Loading<div class="hidden">Future music project.</div></div>
+<div class="card" onclick="toggle(this)">🌐 Portfolio Expansion<div class="hidden">More designs and creations.</div></div>
+<div class="card" onclick="toggle(this)">🚀 Creative Lab<div class="hidden">Ideas, beats and experiments.</div></div>
+<div class="card" onclick="toggle(this)">🏆 Dream Goals<div class="hidden">Keep learning and creating.</div></div>
+</div>
+</section>
+
+<footer>ANGVIL  • Interactive Creative Studio ✨</footer>
+
+<script>
+const words=["Future Artist","Singer","Designer","Creator","ANGVIL"];
+let i=0;setInterval(()=>{document.getElementById("type").textContent=words[i];i=(i+1)%words.length;},1200);
+function toggle(el){
+ let h=el.querySelector('.hidden');
+ h.style.display=h.style.display==='block'?'none':'block';
+}
+</script>
+</body>
+</html>
